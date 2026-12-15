@@ -382,3 +382,50 @@ button { cursor: pointer; font-family: inherit; }
   .scrapbook-desk { padding: 35px 18px; }
   .answer-options { grid-template-columns: 1fr; }
 }
+.secret-challenges {
+  text-align: center;
+  margin: 60px auto;
+  padding: 25px;
+}
+
+.secret-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 25px 0;
+}
+
+.secret-btn {
+  width: 55px;
+  height: 55px;
+  border: 1px solid #d9aec7;
+  border-radius: 50%;
+  background: #fff5fa;
+  color: #805873;
+  font-size: 25px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.secret-btn:hover {
+  transform: scale(1.15) rotate(8deg);
+}
+
+.challenge-note {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 25px;
+  background: #fff8f5;
+  border: 1px dashed #c99bb5;
+  border-radius: 15px;
+  color: #604b5b;
+}
+
+.challenge-note button {
+  padding: 9px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #e8c5d8;
+  color: #604b5b;
+  cursor: pointer;
+}
