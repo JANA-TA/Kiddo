@@ -120,7 +120,22 @@
         <img src="assets/cake.gif" class="scrapbook-gif" alt="Anime girl eating cake">
         <p>Okay, now let's actually eat cake!</p>
       </article>
-    </section>
+      <section class="secret-challenges">
+  <h2>Some things are hidden here...</h2>
+  <p>Find all three little secrets ♡</p>
+
+  <div class="secret-buttons">
+    <button class="secret-btn" onclick="showChallenge(0)">✦</button>
+    <button class="secret-btn" onclick="showChallenge(1)">♡</button>
+    <button class="secret-btn" onclick="showChallenge(2)">🧲</button>
+  </div>
+
+  <div id="challengeNote" class="challenge-note" hidden>
+    <h3 id="challengeTitle"></h3>
+    <p id="challengeText"></p>
+    <button onclick="closeChallenge()">Close</button>
+  </div>
+</section>
 
     <div class="secret-surprise">
       <button id="surpriseButton">One last thing... 💌</button>
