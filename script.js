@@ -67,7 +67,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const track = document.querySelector(".timing-track");
     const maxPosition = track.clientWidth - timingMarker.offsetWidth;
-    const progress = ((timestamp - gameStart) % 1800) / 1800;
+    const progress = ((timestamp - gameStart) % 3600) / 3600;
     const movement = progress < 0.5 ? progress * 2 : 2 - progress * 2;
 
     timingMarker.style.left = `${movement * maxPosition}px`;
