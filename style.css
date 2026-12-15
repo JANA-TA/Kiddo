@@ -1,9 +1,7 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Playfair+Display:wght@500;600;700&display=swap');
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
   margin: 0;
@@ -12,24 +10,15 @@ body {
   font-family: 'Patrick Hand', cursive;
 }
 
-button {
-  cursor: pointer;
-  font-family: inherit;
-}
-
-[hidden] {
-  display: none !important;
-}
-
-/* WELCOME */
+button { cursor: pointer; font-family: inherit; }
+[hidden] { display: none !important; }
 
 .welcome-screen {
   min-height: 100vh;
   display: grid;
   place-items: center;
   padding: 24px;
-  background:
-    radial-gradient(#e9cbdc 1px, transparent 1px);
+  background: radial-gradient(#e9cbdc 1px, transparent 1px);
   background-size: 24px 24px;
 }
 
@@ -63,10 +52,7 @@ button {
   margin-bottom: 20px;
 }
 
-.small-note {
-  color: #aa819f;
-  font-size: 18px;
-}
+.small-note { color: #aa819f; font-size: 18px; }
 
 .welcome-paper h1 {
   font-family: 'Playfair Display', serif;
@@ -75,17 +61,8 @@ button {
   margin: 15px 0 5px;
 }
 
-.welcome-paper h2 {
-  font-size: 27px;
-  font-weight: normal;
-  margin: 0;
-}
-
-.welcome-text {
-  font-size: 20px;
-  line-height: 1.6;
-  margin: 25px 0;
-}
+.welcome-paper h2 { font-size: 27px; font-weight: normal; margin: 0; }
+.welcome-text { font-size: 20px; line-height: 1.6; margin: 25px 0; }
 
 #welcomeScreen button {
   border: 1px solid #c58aaa;
@@ -97,30 +74,184 @@ button {
   transition: 0.2s;
 }
 
-#welcomeScreen button:hover {
+#welcomeScreen button:hover { background: #dbaac6; transform: translateY(-3px); }
+.bottom-decoration { margin: 25px 0 0; }
+
+/* GIFT CHALLENGE */
+
+.gift-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 25px 15px;
+  background-color: #f3e1eb;
+  background-image: radial-gradient(#d9b6cc 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.gift-card {
+  width: min(100%, 540px);
+  padding: 30px 24px;
+  text-align: center;
+  background: #fffaf1;
+  border: 1px solid #ead9df;
+  box-shadow: 4px 7px 20px #76536c22;
+  border-radius: 5px;
+}
+
+.gift-card h1 {
+  color: #ae7397;
+  font: 600 clamp(27px, 6vw, 38px) 'Playfair Display', serif;
+  margin: 8px 0;
+}
+
+.gift-card p { font-size: 19px; line-height: 1.45; }
+
+.gift-stage {
+  height: 205px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.gift-box {
+  position: relative;
+  width: 130px;
+  height: 105px;
+  background: #d78bb2;
+  border: 3px solid #b66d98;
+  border-radius: 5px;
+  transform: scale(1);
+  transition: transform 0.35s ease;
+}
+
+.gift-box::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 48px;
+  width: 25px;
+  height: 100%;
+  background: #fff0d9;
+}
+
+.gift-lid {
+  position: absolute;
+  width: 144px;
+  height: 25px;
+  top: -25px;
+  left: -10px;
+  background: #e9a6c8;
+  border: 3px solid #b66d98;
+  border-radius: 5px;
+}
+
+.gift-ribbon {
+  position: absolute;
+  top: -25px;
+  left: 48px;
+  width: 25px;
+  height: 25px;
+  background: #fff0d9;
+}
+
+.gift-bow {
+  position: absolute;
+  top: -52px;
+  left: 43px;
+  color: #b66d98;
+  font-size: 35px;
+}
+
+.timing-track {
+  height: 24px;
+  width: 100%;
+  max-width: 360px;
+  margin: 20px auto;
+  position: relative;
+  background: #ead9e4;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.target-zone {
+  position: absolute;
+  height: 100%;
+  width: 22%;
+  left: 39%;
+  background: #dba5c4;
+  border-left: 2px solid #a66391;
+  border-right: 2px solid #a66391;
+}
+
+#timingMarker {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 7px;
+  background: #76506e;
+  border-radius: 5px;
+}
+
+#unwrapButton, #openScrapbookButton {
+  border: 1px solid #c58aaa;
+  background: #e9c6d9;
+  color: #69475f;
+  padding: 12px 28px;
+  border-radius: 25px;
+  font-size: 20px;
+  margin: 8px;
+}
+
+#unwrapButton:hover, #openScrapbookButton:hover {
   background: #dbaac6;
-  transform: translateY(-3px);
+  transform: scale(1.04);
 }
 
-.bottom-decoration {
-  margin: 25px 0 0;
+#layerCounter { color: #a66391; font-weight: bold; }
+#gameFeedback, #questionFeedback { min-height: 28px; }
+
+.answer-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 20px 0;
 }
 
-/* SCRAPBOOK DESK */
+.answer-options button {
+  background: #fff0f5;
+  color: #604b5d;
+  border: 1px solid #d9b5c9;
+  border-radius: 8px;
+  padding: 13px 8px;
+  font-size: 17px;
+}
+
+.answer-options button:hover {
+  background: #efd5e3;
+}
+
+.answer-options button:disabled { cursor: default; opacity: 0.75; }
+
+#questionText {
+  font: 600 21px 'Playfair Display', serif;
+  color: #a66391;
+}
+
+#finalUnlock { padding: 15px 0; }
+
+/* SCRAPBOOK */
 
 .scrapbook-desk {
   min-height: 100vh;
   padding: 45px 20px;
   background-color: #ead7e3;
-  background-image:
-    radial-gradient(#cdaec5 1px, transparent 1px);
+  background-image: radial-gradient(#cdaec5 1px, transparent 1px);
   background-size: 20px 20px;
 }
 
-.desk-heading {
-  text-align: center;
-  margin: 0 auto 45px;
-}
+.desk-heading { text-align: center; margin: 0 auto 45px; }
 
 .desk-heading h1 {
   font-family: 'Playfair Display', serif;
@@ -129,11 +260,7 @@ button {
   margin: 10px;
 }
 
-.desk-heading p {
-  font-size: 19px;
-}
-
-/* PAPER NOTES */
+.desk-heading p { font-size: 19px; }
 
 .scrapbook-area {
   max-width: 1050px;
@@ -153,13 +280,8 @@ button {
   border: 1px solid #e9d9d8;
 }
 
-.paper:nth-child(odd) {
-  transform: rotate(-2deg);
-}
-
-.paper:nth-child(even) {
-  transform: rotate(2deg);
-}
+.paper:nth-child(odd) { transform: rotate(-2deg); }
+.paper:nth-child(even) { transform: rotate(2deg); }
 
 .paper h2 {
   font-family: 'Playfair Display', serif;
@@ -168,34 +290,13 @@ button {
   margin-top: 0;
 }
 
-.paper p {
-  font-size: 19px;
-  line-height: 1.5;
-}
+.paper p { font-size: 19px; line-height: 1.5; }
 
-.study-note {
-  background: #fff9ed;
-}
-
-.disappearing-note {
-  background: #fff0f5;
-}
-
-.sleepy-note {
-  background: #f7efff;
-}
-
-.pc-note {
-  background: #fff5ee;
-}
-
-.calculator-note {
-  background: #fdf4f8;
-}
-
-.birthday-note {
-  background: #fff9ed;
-}
+.study-note, .birthday-note { background: #fff9ed; }
+.disappearing-note { background: #fff0f5; }
+.sleepy-note { background: #f7efff; }
+.pc-note { background: #fff5ee; }
+.calculator-note { background: #fdf4f8; }
 
 .sticker {
   position: absolute;
@@ -213,57 +314,6 @@ button {
   transform: rotate(-5deg);
 }
 
-footer {
-  text-align: center;
-  padding: 45px 10px 15px;
-  font-size: 19px;
-}
-
-/* ANIMATIONS */
-
-@keyframes paper-in {
-  from {
-    opacity: 0;
-    transform: translateY(25px) rotate(-4deg);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) rotate(-1deg);
-  }
-}
-
-.leaving {
-  animation: fade-out 0.7s forwards;
-}
-
-@keyframes fade-out {
-  to {
-    opacity: 0;
-    transform: scale(0.95);
-  }
-}
-
-.appearing {
-  animation: paper-in 0.9s ease;
-}
-
-/* MOBILE */
-
-@media (max-width: 650px) {
-  .scrapbook-area {
-    grid-template-columns: 1fr;
-    gap: 28px;
-  }
-
-  .paper {
-    min-height: 190px;
-  }
-
-  .scrapbook-desk {
-    padding: 35px 18px;
-  }
-}
-
 .scrapbook-gif {
   display: block;
   width: 100%;
@@ -273,6 +323,7 @@ footer {
   margin: 18px auto 5px;
   border-radius: 8px;
 }
+
 .scrapbook-photo {
   display: block;
   width: 85%;
@@ -284,11 +335,8 @@ footer {
   box-shadow: 2px 4px 10px rgba(80, 50, 70, 0.16);
   transform: rotate(-2deg);
 }
-.secret-surprise {
-  text-align: center;
-  margin: 45px auto;
-  padding: 25px;
-}
+
+.secret-surprise { text-align: center; margin: 45px auto; padding: 25px; }
 
 #surpriseButton {
   background: #d9b5d9;
@@ -302,9 +350,7 @@ footer {
   box-shadow: 2px 4px 8px rgba(80, 50, 70, 0.15);
 }
 
-#surpriseButton:hover {
-  transform: rotate(-2deg) scale(1.05);
-}
+#surpriseButton:hover { transform: rotate(-2deg) scale(1.05); }
 
 #surpriseMessage {
   max-width: 450px;
@@ -315,4 +361,24 @@ footer {
   border-radius: 10px;
   font-size: 18px;
   line-height: 1.7;
+}
+
+@keyframes paper-in {
+  from { opacity: 0; transform: translateY(25px) rotate(-4deg); }
+  to { opacity: 1; transform: translateY(0) rotate(-1deg); }
+}
+
+.leaving { animation: fade-out 0.7s forwards; }
+
+@keyframes fade-out {
+  to { opacity: 0; transform: scale(0.95); }
+}
+
+.appearing { animation: paper-in 0.9s ease; }
+
+@media (max-width: 650px) {
+  .scrapbook-area { grid-template-columns: 1fr; gap: 28px; }
+  .paper { min-height: 190px; }
+  .scrapbook-desk { padding: 35px 18px; }
+  .answer-options { grid-template-columns: 1fr; }
 }
