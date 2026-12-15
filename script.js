@@ -197,16 +197,16 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 const hiddenChallenges = [
   {
-    title: "The 19 Challenge ✦",
-    text: "Complete 19 total focused study hours before 2027. Every session counts. No excuses, no rushing!"
+    title: "The 19-Hour Challenge ✦",
+    text: "Complete 19 focused study hours before 2027, In a day. Every hour counts!"
   },
   {
-    title: "The 6-Hour Challenge ♡",
-    text: "Complete a 6-hour study day divided into 3 sets of 2 hours. Take proper breaks between sets!"
+    title: "The 3-Part Challenge ♡",
+    text: "Complete 3 study sessions of 6 hours each in one day, with proper breaks between them."
   },
   {
     title: "The Magnetic Test 🧲",
-    text: "Solve 19 Physics questions from Magnetism. Take turns solving and explaining. Both must get at least 15 correct. No notes allowed!"
+    text: "Solve 19 Physics questions from Magnetism. Take turns solving and explaining. Both must get at least 17 correct. No notes allowed!"
   }
 ];
 
