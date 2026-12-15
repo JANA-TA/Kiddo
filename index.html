@@ -7,33 +7,67 @@
   <title>A Little Something for Kiddo ♡</title>
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-  <!-- WELCOME SCREEN -->
+  <!-- WELCOME -->
   <section id="welcomeScreen" class="welcome-screen">
     <div class="welcome-paper">
       <span class="welcome-decoration">♡ ✿ ♡</span>
       <p class="small-note">a little something made just for you</p>
-
       <h1>Hey Kiddo,</h1>
       <h2>this one's for you ♡</h2>
-
       <p class="welcome-text">
         A little collection of memories, silly moments,
         and things I wanted you to have.
       </p>
-
       <button id="enterButton">Come inside ♡</button>
-
       <span class="welcome-decoration bottom-decoration">✿ ☆ ✿</span>
     </div>
   </section>
 
+  <!-- GIFT CHALLENGE -->
+  <section id="giftScreen" class="gift-screen" hidden>
+    <div class="gift-card">
+      <p class="small-note">A birthday challenge for you</p>
+      <h1>The 19-layer gift 🎁</h1>
+      <p id="giftInstruction">Click the gift when the marker enters the pink zone!</p>
 
-  <!-- SCRAPBOOK DESK -->
+      <div class="gift-stage">
+        <div id="giftBox" class="gift-box">
+          <div class="gift-lid"></div>
+          <div class="gift-ribbon"></div>
+          <div class="gift-bow">♡</div>
+        </div>
+      </div>
+
+      <div id="timingGame">
+        <div class="timing-track">
+          <div class="target-zone"></div>
+          <div id="timingMarker"></div>
+        </div>
+        <button id="unwrapButton">Unwrap! 🎀</button>
+      </div>
+
+      <p id="layerCounter">Layer 1 of 19</p>
+      <p id="gameFeedback" aria-live="polite">Let's see how good your timing is.</p>
+
+      <div id="questionArea" hidden>
+        <p id="questionNumber"></p>
+        <h2 id="questionText"></h2>
+        <div id="answerOptions" class="answer-options"></div>
+        <p id="questionFeedback" aria-live="polite"></p>
+      </div>
+
+      <div id="finalUnlock" hidden>
+        <h2>All layers unlocked! ♡</h2>
+        <p>You did it, Kiddo. Now open your birthday gift.</p>
+        <button id="openScrapbookButton">Open the final gift ♡</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCRAPBOOK -->
   <main id="scrapbookDesk" class="scrapbook-desk" hidden>
-
     <header class="desk-heading">
       <p>made with a little bit of chaos and lots of love</p>
       <h1>Kiddo's little corner ♡</h1>
@@ -41,97 +75,62 @@
     </header>
 
     <section class="scrapbook-area">
-
       <article class="paper study-note">
         <span class="tape">✿</span>
         <h2>Our study era 📚</h2>
-        <p>
-          You studied all day, and honestly,
-          watching you made me want to do better too.
-        </p>
+        <p>You studied all day, and honestly, watching you made me want to do better too.</p>
         <p>Guess we motivated each other.</p>
       </article>
 
-      
-<article class="paper disappearing-note">
-  <h2>The disappearing episodes</h2>
-  <p>
-    Sometimes you disappear during our study sessions.
-    And then you come back with an explanation. 😂
-  </p>
-
-  <img src="assets/asdf.gif"
-       class="scrapbook-gif"
-       alt="Funny disappearing reaction">
-</article>
-
+      <article class="paper disappearing-note">
+        <h2>The disappearing episodes</h2>
+        <p>Sometimes you disappear during our study sessions. And then you come back with an explanation. 😂</p>
+        <img src="assets/asdf.gif" class="scrapbook-gif" alt="Funny disappearing reaction">
+      </article>
 
       <article class="paper sleepy-note">
         <h2>Sleepy hours</h2>
-        <p>
-          Apparently my head slowly going down
-          during study sessions is now documented history.
-        </p>
+        <p>Apparently my head slowly going down during study sessions is now documented history.</p>
         <p>And someone keeps recording it. 😭</p>
         <div class="sticker">😴</div>
       </article>
 
+      <article class="paper pc-note">
+        <h2>The PC disaster era 💻</h2>
+        <p>Remember when my PC and internet were the problem? Now it's your turn. 😭</p>
+        <div class="sticker">💀</div>
+      </article>
 
-<article class="paper pc-note">
-  <h2>The PC disaster era 💻</h2>
-  <p>
-    Remember when my PC and internet were the problem?
-    Now it's your turn. 😭
-  </p>
-  <div class="sticker">💀</div>
-</article>
-
-<article class="paper">
-  <h2>Just 10 minutes... ⏰</h2>
-  <p>When either of us takes a little longer.</p>
-
-  <img src="assets/clock-cat.gif"
-       class="scrapbook-gif"
-       alt="Cat changing the clock">
-</article>
+      <article class="paper">
+        <h2>Just 10 minutes... ⏰</h2>
+        <p>When either of us takes a little longer.</p>
+        <img src="assets/clock-cat.gif" class="scrapbook-gif" alt="Cat changing the clock">
+      </article>
 
       <article class="paper calculator-note">
-  <h2>The calculator incident 😂</h2>
-  <p>Calculator in hand, completely asleep.</p>
-  <p>This picture deserves its own place here. 😭</p>
- <img src="assets/calculator.png.png" class="scrapbook-photo" alt="Kiddo holding her calculator while asleep">
-</article>
-      
-<article class="paper birthday-note">
-  <h2>And finally... 🎂</h2>
-  <p>
-    Happy Birthday, Kiddo!
-    Hope your day is full of happiness,
-    good surprises and lots of cake.
-  </p>
+        <h2>The calculator incident 😂</h2>
+        <p>Calculator in hand, completely asleep.</p>
+        <p>This picture deserves its own place here. 😭</p>
+        <img src="assets/calculator.png.png" class="scrapbook-photo" alt="Kiddo holding her calculator while asleep">
+      </article>
 
-  <img src="assets/cake.gif"
-       class="scrapbook-gif"
-       alt="Anime girl eating cake">
+      <article class="paper birthday-note">
+        <h2>And finally... 🎂</h2>
+        <p>Happy Birthday, Kiddo! Hope your day is full of happiness, good surprises and lots of cake.</p>
+        <img src="assets/cake.gif" class="scrapbook-gif" alt="Anime girl eating cake">
+        <p>Okay, now let's actually eat cake!</p>
+      </article>
+    </section>
 
-  <p>Okay, now let's actually eat cake!</p>
-</article>
-
-   </section>
-
-<div class="secret-surprise">
-  <button id="surpriseButton">One last thing... 💌</button>
-  <p id="surpriseMessage" hidden>
-    You made so many ordinary study sessions memorable.
-    I'm really glad we became friends. Happy Birthday, Kiddo! ♡
-  </p>
-</div>
-
-<footer>
-
+    <div class="secret-surprise">
+      <button id="surpriseButton">One last thing... 💌</button>
+      <p id="surpriseMessage" hidden>
+        You made so many ordinary study sessions memorable.
+        I'm really glad we became friends. Happy Birthday, Kiddo! ♡
+      </p>
+    </div>
   </main>
 
   <script src="script.js"></script>
-
 </body>
 </html>
