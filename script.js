@@ -195,3 +195,31 @@ document.addEventListener("DOMContentLoaded", () => {
     surpriseButton.textContent = "A little message for you ♡";
   });
 });
+const hiddenChallenges = [
+  {
+    title: "The 19 Challenge ✦",
+    text: "Complete 19 total focused study hours before 2027. Every session counts. No excuses, no rushing!"
+  },
+  {
+    title: "The 6-Hour Challenge ♡",
+    text: "Complete a 6-hour study day divided into 3 sets of 2 hours. Take proper breaks between sets!"
+  },
+  {
+    title: "The Magnetic Test 🧲",
+    text: "Solve 19 Physics questions from Magnetism. Take turns solving and explaining. Both must get at least 15 correct. No notes allowed!"
+  }
+];
+
+function showChallenge(index) {
+  document.getElementById("challengeTitle").textContent =
+    hiddenChallenges[index].title;
+
+  document.getElementById("challengeText").textContent =
+    hiddenChallenges[index].text;
+
+  document.getElementById("challengeNote").hidden = false;
+}
+
+function closeChallenge() {
+  document.getElementById("challengeNote").hidden = true;
+}
